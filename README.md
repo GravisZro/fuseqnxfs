@@ -105,3 +105,9 @@ src/
 docs/
   qnx4-format.md
 ```
+
+## License
+
+qfsmount is licensed under the **GNU General Public License, version 2**
+(GPL-2.0-only).  See [`COPYING`](COPYING) for the full license text and
+[`LICENSE`](LICENSE) for the copyright notice.
